@@ -51,3 +51,7 @@ CampusNotes helps students organize academic information and manage study notes 
 
 - v0.1.0 - Initial CampusNotes project setup.
 - v1.0.0 - Updated notes management and search functionality.
+
+## Git Workflow
+
+Project changes are tracked using Git commits with descriptive messages.
